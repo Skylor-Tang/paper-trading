@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>模拟盘训练营 · 真行情 假钱 真练习</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">盘</div>
+      <div>
+        <div class="brand-name">模拟盘训练营</div>
+        <div class="brand-sub">PAPER TRADING</div>
+      </div>
+    </div>
+
+    <button class="nav-item active" data-nav="market"><span class="nav-ico">◎</span><span>行情</span></button>
+    <button class="nav-item" data-nav="trade"><span class="nav-ico">⇄</span><span>交易</span></button>
+    <button class="nav-item" data-nav="positions"><span class="nav-ico">▤</span><span>持仓</span></button>
+    <button class="nav-item" data-nav="learn"><span class="nav-ico">✎</span><span>学习</span></button>
+    <button class="nav-item" data-nav="history"><span class="nav-ico">≡</span><span>记录</span></button>
+
+    <div class="side-account">
+      <div class="lbl">模拟总资产</div>
+      <div class="val mono" id="sideTotal">--</div>
+      <div class="lbl" style="margin-top:6px">累计盈亏 <span id="sidePnl" class="mono"></span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="page-title" id="pageTitle">行情</div>
+      <div class="market-status"><span class="dot" id="statusDot"></span><span id="statusText">连接中…</span></div>
+      <div class="search-box">
+        <span class="ico">⌕</span>
+        <input id="searchInput" placeholder="搜股票 / ETF / 基金，如 茅台、510300" autocomplete="off">
+        <div class="search-result" id="searchResult" style="display:none"></div>
+      </div>
+    </div>
+    <div class="content" id="view"></div>
+  </main>
+</div>
+<div id="modalRoot"></div>
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# 运行时数据（账户、持仓、成交记录）
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# 启动时自动下载的基金代码缓存（1.2MB，可自动生成）
+fundcodes.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# 日志与系统文件
+*.log
+.DS_Store
